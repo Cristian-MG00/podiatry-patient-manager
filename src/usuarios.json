@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1",
+    "nombre": "Juan Pérez",
+    "email": "juan.perez@gmail.com"
+  },
+  {
+    "id": "2",
+    "nombre": "María Gómez",
+    "email": "maria.gomez@gmail.com"
+  },
+  {
+    "id": "3",
+    "nombre": "Carlos López",
+    "email": "carlos.lopez@gmail.com"
+  },
+  {
+    "id": "4",
+    "nombre": "Lucía Fernández",
+    "email": "lucia.fernandez@gmail.com"
+  },
+  {
+    "id": "5",
+    "nombre": "Martín Rodríguez",
+    "email": "martin.rodriguez@gmail.com"
+  },
+  {
+    "id": "6",
+    "nombre": "Sofía Martínez",
+    "email": "sofia.martinez@gmail.com"
+  },
+  {
+    "id": "7",
+    "nombre": "Diego Sánchez",
+    "email": "diego.sanchez@gmail.com"
+  },
+  {
+    "id": "8",
+    "nombre": "Valentina Romero",
+    "email": "valentina.romero@gmail.com"
+  },
+  {
+    "id": "9",
+    "nombre": "Nicolás Torres",
+    "email": "nicolas.torres@gmail.com"
+  },
+  {
+    "id": "10",
+    "nombre": "Camila Díaz",
+    "email": "camila.diaz@gmail.com"
+  }
+]
